@@ -8,12 +8,6 @@
 
 An end-to-end Power BI project exploring **31,653 UK railway transactions** to understand ticket purchasing behaviour, revenue performance, route contribution, delay reasons, and journey reliability.
 
-The report, titled **UK Rail Journey Insights**, combines commercial and operational views across two interactive pages: **Journey Overview** and **Route Performance**.
-
-This repository is based on [“UK Rail Journey Insights: Analysing Journey Performance, Revenue and Reliability with Power BI”](https://medium.com/@infolinkmuoki/uk-rail-journey-insights-analysing-journey-performance-revenue-and-reliability-with-power-bi-f24fb7c2e09d), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-> **Accuracy note:** The source article publishes the Power BI workflow, screenshots, and documented results. It does not publish the original `.pbix` file, original CSV, or a separate Excel project workbook. The included Excel file is a documentation companion containing only information explicitly published in the article.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
