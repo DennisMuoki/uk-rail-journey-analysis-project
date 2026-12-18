@@ -8,22 +8,6 @@
 
 An end-to-end Power BI project exploring **31,653 UK railway transactions** to understand ticket purchasing behaviour, revenue performance, route contribution, delay reasons, and journey reliability.
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## [![Project overview](https://img.shields.io/badge/01-Project%20overview-1f6feb)](#project-overview)
 
 Railway operators need to balance revenue generation with reliable service delivery. This project turns ticket transactions into a two-page report covering:
